@@ -61,8 +61,8 @@ Les principaux objectifs de ce projet sont :
 
 <a id="architecture-technique-du-projet"></a>
 ## 4. Architecture technique du projet
-![Architecture technique du projet CineBook](./public/images/architecture-cinebook.png.png)
 
+![Architecture technique du projet CineBook](./public/images/architecture-cinebook.png.png)
 
 Le projet utilise les technologies suivantes :
 
@@ -88,7 +88,7 @@ Pour installer et exécuter le projet, il faut avoir :
 - npm
 - Visual Studio Code
 - Un navigateur web
-- Git (pour la gestion du projet)
+- Git (pour récupérer le projet)
 
 <a id="installation-et-lancement-du-projet"></a>
 ## 6. Installation et lancement du projet
@@ -177,6 +177,7 @@ Cette partie représente l'interface utilisateur de l'application.
 La page d'accueil représente la première interface de l'application CineBook. Elle permet aux utilisateurs de découvrir les films disponibles et de consulter leurs informations.
 
 **Fonctionnalités :**
+
 - Affichage des films.
 - Présentation des titres et des prix.
 - Accès à la réservation à travers le bouton « Réserver ».
@@ -184,8 +185,8 @@ La page d'accueil représente la première interface de l'application CineBook. 
 **Capture d'écran :**
 
 ![Page d'accueil](./public/images/accueil.png)
-![Films et prix](./public/images/prix.png)
 
+![Films et prix](./public/images/prix.png)
 
 **Explication du fonctionnement :**
 
@@ -194,17 +195,15 @@ La page utilise des composants React pour afficher les films et faciliter la nav
 <a id="gestion-des-films"></a>
 ### 8.2 Gestion des films
 
-## Espace Administration – Gestion des films
-
 L'application contient un espace d'administration qui permet de gérer les films disponibles.
 
-### 1. Formulaire d'ajout d'un film
+**1. Formulaire d'ajout d'un film**
 
 Cette interface permet à l'administrateur d'ajouter un nouveau film en remplissant le formulaire.
 
 ![Formulaire d'ajout](./public/images/form.png)
 
-### 2. Liste des films et opérations CRUD
+**2. Liste des films et opérations CRUD**
 
 Cette interface affiche la liste des films avec les actions permettant de modifier ou de supprimer un film.
 
@@ -216,24 +215,23 @@ Les opérations CRUD utilisées sont :
 - **Read :** Afficher la liste des films.
 - **Update :** Modifier les informations d'un film.
 - **Delete :** Supprimer un film.
-- ### Explication du code
 
-#### 1. Initialisation et gestion de l'état
+**Explication du code**
+
+**1. Initialisation et gestion de l'état**
 
 ![Code 1](./public/code1.png)
 
-#### 2. Ajout et modification d'un film
+**2. Ajout et modification d'un film**
 
 ![Code 2](./public/code2.jpeg)
 
-#### 3. Suppression et affichage des films
+**3. Suppression et affichage des films**
 
 ![Code 3](./public/code3.jpeg)
 
 <a id="systeme-de-reservation"></a>
 ### 8.3 Système de réservation
-
-## Système de réservation
 
 Le système de réservation permet aux utilisateurs de réserver leurs places de cinéma facilement.
 
@@ -246,12 +244,11 @@ L'utilisateur peut :
 - Confirmer sa réservation.
 
 Les informations sélectionnées sont utilisées pour préparer la confirmation de réservation.
+
 ![Page de réservation](./public/images/reserver.png)
 
 <a id="selection-des-places"></a>
 ### 8.4 Sélection des places
-
-### Sélection des places
 
 L'utilisateur peut sélectionner les places disponibles dans la salle de cinéma.
 
@@ -261,10 +258,88 @@ L'utilisateur peut sélectionner les places disponibles dans la salle de cinéma
 
 ![Sélection des places](./public/images/selection-place.png)
 
+**Scénario complet d'une réservation**
+
+Pour expliquer le fonctionnement du système de réservation, prenons l'exemple d'un utilisateur qui souhaite réserver des places pour le film **Avatar**.
+
+**1. Première réservation**
+
+L'utilisateur accède à la page de réservation et effectue les choix suivants :
+
+- Film : Avatar
+- Date : 19/12/2026
+- Séance : 18h00
+
+Après avoir sélectionné ces informations, le système affiche les 10 places disponibles dans la salle de cinéma.
+
+À ce moment-là, toutes les places sont affichées en **gris**, car aucune place n'a encore été réservée pour ce film, cette date et cette séance.
+
+**2. Sélection des places**
+
+L'utilisateur choisit deux places, par exemple les places 1 et 2.
+
+Dès qu'il sélectionne une place, sa couleur change et devient **violette**, ce qui indique qu'elle est sélectionnée.
+
+Les autres places restent en gris et sont toujours disponibles.
+
+**3. Confirmation de la réservation**
+
+Après avoir choisi ses places, l'utilisateur clique sur le bouton de confirmation.
+
+Le système enregistre les informations de la réservation dans LocalStorage :
+
+- Le film : Avatar
+- La date : 19/12/2026
+- La séance : 18h00
+- Les places : 1 et 2
+- Le prix total de la réservation
+
+L'utilisateur est ensuite dirigé vers la page de confirmation où il peut consulter le récapitulatif de sa réservation.
+
+**4. Nouvelle consultation de la même séance**
+
+L'utilisateur retourne sur la page de réservation et sélectionne exactement les mêmes informations :
+
+- Film : Avatar
+- Date : 19/12/2026
+- Séance : 18h00
+
+Cette fois, le système vérifie les réservations déjà enregistrées dans LocalStorage.
+
+Les places 1 et 2 apparaissent maintenant en **marron**, car elles sont déjà réservées. Elles ne peuvent donc plus être sélectionnées.
+
+Les autres places restent en gris, car elles sont encore disponibles.
+
+**5. Nouvelle sélection des places disponibles**
+
+L'utilisateur peut alors choisir d'autres places disponibles, par exemple les places 3 et 4.
+
+Lorsqu'il les sélectionne, elles deviennent violettes.
+
+Il peut ensuite confirmer une nouvelle réservation sans pouvoir choisir les places 1 et 2 déjà réservées.
+
+**6. Vérification de la disponibilité**
+
+Le système vérifie la disponibilité des places selon trois éléments :
+
+- Le film sélectionné.
+- La date choisie.
+- La séance sélectionnée.
+
+Ainsi, une place réservée pour Avatar le 19/12/2026 à 18h00 ne sera pas considérée comme réservée pour un autre film, une autre date ou une autre séance.
+
+Ce fonctionnement permet d'éviter la réservation deux fois des mêmes places pour une même séance.
+
+**Signification des couleurs :**
+
+- **Gris :** place disponible.
+- **Violet :** place sélectionnée par l'utilisateur.
+- **Marron :** place déjà réservée et indisponible.
+
+![Scénario complet de réservation](./public/images/meme.png)
+
 <a id="confirmation-de-reservation"></a>
 ### 8.5 Confirmation de réservation
-
-### Confirmation de réservation
 
 Après avoir sélectionné le film, la date, la séance et les places, l'utilisateur peut confirmer sa réservation.
 
@@ -281,11 +356,10 @@ La page de confirmation affiche un récapitulatif des informations :
 <a id="mes-reservations"></a>
 ### 8.6 Mes réservations
 
-### Mes réservations
-
 Cette page permet à l'utilisateur de consulter la liste de ses réservations enregistrées.
 
 L'utilisateur peut voir :
+
 - Le titre du film.
 - La date de réservation.
 - La séance choisie.
@@ -298,8 +372,6 @@ Il peut également annuler une réservation.
 
 <a id="page-introuvable"></a>
 ### 8.7 Page introuvable (404)
-
-### Page introuvable (404)
 
 Cette page s'affiche lorsque l'utilisateur accède à une adresse qui n'existe pas dans l'application.
 
