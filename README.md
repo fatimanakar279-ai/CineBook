@@ -62,6 +62,7 @@ Les principaux objectifs de ce projet sont :
 <a id="architecture-technique-du-projet"></a>
 ## 4. Architecture technique du projet
 
+
 Le projet utilise les technologies suivantes :
 
 | Technologie | Utilisation |
@@ -70,7 +71,7 @@ Le projet utilise les technologies suivantes :
 | JavaScript | Logique de l'application |
 | Redux | Gestion de l'état global |
 | React Router | Navigation entre les pages |
-| HTML | Structure des pages |
+| jsx | Structure des composants React et création des éléments de l'interface utilisateur. |
 | CSS | Mise en forme et design |
 | LocalStorage | Sauvegarde des réservations |
 | Vite | Création et lancement du projet |
