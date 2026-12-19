@@ -1,8 +1,36 @@
 
-import films from "../data/films";
+import { useState, useEffect } from "react";
+import filmsData from "../data/films";
 import FilmCard from "../components/FilmCard";
 
 function Accueil() {
+
+    const [films, setFilms] = useState(() => {
+        const donnees = localStorage.getItem("films");
+
+        if (donnees) {
+            return JSON.parse(donnees);
+        }
+
+        return filmsData;
+    });
+
+    useEffect(() => {
+        const mettreAJourFilms = () => {
+            const donnees = localStorage.getItem("films");
+
+            if (donnees) {
+                setFilms(JSON.parse(donnees));
+            }
+        };
+
+        window.addEventListener("storage", mettreAJourFilms);
+
+        return () => {
+            window.removeEventListener("storage", mettreAJourFilms);
+        };
+    }, []);
+
     return (
         <div className="accueil">
 
