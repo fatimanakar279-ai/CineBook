@@ -186,6 +186,7 @@ La page d'accueil représente la première interface de l'application CineBook. 
 ![Page d'accueil](./public/images/accueil.png)
 ![Page d'accueil](./public/images/accueil2.png)
 
+
 **Explication du fonctionnement :**
 
 La page utilise des composants React pour afficher les films et faciliter la navigation vers le système de réservation.
