@@ -299,7 +299,13 @@ Il peut également annuler une réservation.
 <a id="page-introuvable"></a>
 ### 8.7 Page introuvable (404)
 
+### Page introuvable (404)
+
 Cette page s'affiche lorsque l'utilisateur accède à une adresse qui n'existe pas dans l'application.
+
+Elle permet d'informer l'utilisateur que la page demandée est introuvable et de retourner à la page d'accueil.
+
+![Page introuvable](./public/images/page-introuvable.png)
 
 <a id="gestion-detat-avec-redux"></a>
 ## 9. Gestion d'état avec Redux
