@@ -184,7 +184,7 @@ La page d'accueil représente la première interface de l'application CineBook. 
 **Capture d'écran :**
 
 ![Page d'accueil](./public/images/accueil.png)
-![Page d'accueil](./public/images/accueil3.png)
+![Films et prix](./public/images/prix.png)
 
 
 **Explication du fonctionnement :**
