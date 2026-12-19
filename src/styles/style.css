@@ -1,0 +1,483 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f3f8;
+    color: #222;
+}
+
+.navbar {
+    background-color: #171329;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar div {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #c5a5ff;
+}
+
+.container {
+    min-height: 65vh;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.container h1 {
+    margin-bottom: 20px;
+    color: #171329;
+}
+
+.footer {
+    background-color: #171329;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* PAGE ACCUEIL */
+
+.accueil {
+    min-height: 80vh;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(135deg, #171329, #49306b);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ddd;
+}
+
+/* FILMS */
+
+.films-section {
+    padding: 50px 40px;
+}
+
+.films-section h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 28px;
+    color: #171329;
+}
+
+.films-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* FILM CARD */
+
+.film-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.film-card:hover {
+    transform: translateY(-7px);
+}
+
+.film-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.film-info {
+    padding: 20px;
+}
+
+.film-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.film-info p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.film-info h4 {
+    color: #49306b;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.btn-reserver {
+    display: block;
+    text-align: center;
+    background: #49306b;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.btn-reserver:hover {
+    background: #171329;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .films-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .films-container {
+        grid-template-columns: 1fr;
+    }
+}
+.seats-container {
+    display: grid;
+    grid-template-columns: repeat(5, 50px);
+    gap: 15px;
+    justify-content: center;
+    margin: 30px;
+}
+
+.seat {
+    width: 50px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ddd;
+    cursor: pointer;
+}
+
+.seat:hover {
+    background-color: #aaa;
+}
+
+.seat.selected {
+    background-color: #49306b;
+    color: white;
+}
+
+.confirmation {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.confirmation h1,
+.confirmation h2 {
+    color: #49306b;
+}
+
+.confirmation p {
+    margin: 15px;
+    font-size: 17px;
+}
+
+.confirmation button,
+.reservation > button {
+    padding: 12px 20px;
+    margin-top: 20px;
+    background: #49306b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.confirmation button:hover {
+    background: #321f4d;
+}
+
+.reservation button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.mes-reservations {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.mes-reservations h1 {
+    color: #49306b;
+    margin-bottom: 30px;
+}
+
+.reservation-card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.reservation-card h2 {
+    color: #49306b;
+}
+
+.reservation-card p {
+    margin: 10px;
+}
+
+.reservation-card button {
+    background-color: #c0392b;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.reservation-card button:hover {
+    background-color: #922b21;
+}
+
+/* Page réservation */
+.reservation {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.reservation h1 {
+    color: #49306b;
+    margin-bottom: 25px;
+}
+
+.reservation h2 {
+    color: #49306b;
+    margin: 20px 0;
+}
+
+/* Formulaire */
+.reservation form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 350px;
+    margin: 25px auto;
+}
+
+.reservation label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.reservation input,
+.reservation select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.reservation form button {
+    padding: 12px;
+    background-color: #49306b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Conteneur des sièges */
+.seats-container {
+    display: grid;
+    grid-template-columns: repeat(5, 50px);
+    gap: 15px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+/* Siège disponible */
+.seat {
+    width: 50px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ddd;
+    color: #333;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.seat:hover {
+    background-color: #aaa;
+}
+
+/* Siège sélectionné */
+.seat.selected {
+    background-color: #49306b;
+    color: white;
+}
+
+/* Siège déjà réservé */
+.seat.occupied {
+    background-color: #d93025;
+    color: white;
+    cursor: not-allowed;
+}
+
+/* Résumé */
+.reservation h3 {
+    color: #49306b;
+    margin-top: 30px;
+}
+
+.reservation p {
+    margin: 12px;
+    font-size: 16px;
+}
+
+/* ESPACE ADMIN */
+
+.admin-films {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.admin-films h1,
+.admin-films h2 {
+    color: #49306b;
+    margin-bottom: 25px;
+}
+
+.admin-films form {
+    max-width: 500px;
+    margin: 20px auto 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.admin-films input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.admin-films button {
+    padding: 10px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 7px;
+    background: #49306b;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-films button:hover {
+    opacity: 0.85;
+}
+
+.admin-films-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.admin-film-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.admin-film-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.admin-film-card h3 {
+    color: #49306b;
+}
+
+.admin-film-card button:last-child {
+    background: #c0392b;
+}
+.page-introuvable {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.page-introuvable h1 {
+    font-size: 100px;
+    color: #49306b;
+    margin: 0;
+}
+
+.page-introuvable h2 {
+    color: #333;
+}
+
+.page-introuvable p {
+    color: #666;
+}
+
+.btn-retour {
+    background: #49306b;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
