@@ -61,7 +61,7 @@ Les principaux objectifs de ce projet sont :
 
 <a id="architecture-technique-du-projet"></a>
 ## 4. Architecture technique du projet
-![Architecture technique du projet CineBook](./public/images/architecture-cinebook.png)
+![Architecture technique du projet CineBook](./public/images/architecture-cinebook.png.png)
 
 
 Le projet utilise les technologies suivantes :
