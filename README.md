@@ -305,7 +305,7 @@ Cette page s'affiche lorsque l'utilisateur accède à une adresse qui n'existe p
 
 Elle permet d'informer l'utilisateur que la page demandée est introuvable et de retourner à la page d'accueil.
 
-![Page introuvable](./public/images/page-introuvable.png)
+![Page introuvable](./public/page-introuvable.png)
 
 <a id="gestion-detat-avec-redux"></a>
 ## 9. Gestion d'état avec Redux
