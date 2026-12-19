@@ -233,18 +233,33 @@ Les opérations CRUD utilisées sont :
 <a id="systeme-de-reservation"></a>
 ### 8.3 Système de réservation
 
-L'utilisateur peut sélectionner un film, choisir une date et sélectionner une séance disponible.
+## Système de réservation
 
-Les informations choisies sont gérées dans l'application avec Redux.
+Le système de réservation permet aux utilisateurs de réserver leurs places de cinéma facilement.
+
+L'utilisateur peut :
+
+- Choisir un film.
+- Sélectionner une date.
+- Choisir une séance.
+- Sélectionner les places disponibles.
+- Confirmer sa réservation.
+
+Les informations sélectionnées sont utilisées pour préparer la confirmation de réservation.
+![Page de réservation](./public/images/reserver.png)
 
 <a id="selection-des-places"></a>
 ### 8.4 Sélection des places
 
-L'application affiche les places disponibles et celles qui sont déjà réservées.
+### Sélection des places
 
-L'utilisateur peut sélectionner plusieurs places disponibles.
+L'utilisateur peut sélectionner les places disponibles dans la salle de cinéma.
 
-Les places déjà réservées ne peuvent pas être sélectionnées.
+- Les places disponibles peuvent être sélectionnées.
+- Les places déjà réservées ne peuvent pas être sélectionnées.
+- Les places sélectionnées sont utilisées pour calculer le prix total.
+
+![Sélection des places](./public/images/selection-place.png)
 
 <a id="confirmation-de-reservation"></a>
 ### 8.5 Confirmation de réservation
