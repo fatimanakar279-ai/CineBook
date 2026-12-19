@@ -194,7 +194,21 @@ La page utilise des composants React pour afficher les films et faciliter la nav
 <a id="gestion-des-films"></a>
 ### 8.2 Gestion des films
 
-L'application contient une interface d'administration permettant de gérer les films.
+## Espace Administration – Gestion des films
+
+L'application contient un espace d'administration qui permet de gérer les films disponibles.
+
+### 1. Formulaire d'ajout d'un film
+
+Cette interface permet à l'administrateur d'ajouter un nouveau film en remplissant le formulaire.
+
+![Formulaire d'ajout](./public/images/form.png)
+
+### 2. Liste des films et opérations CRUD
+
+Cette interface affiche la liste des films avec les actions permettant de modifier ou de supprimer un film.
+
+![Gestion des films](./public/images/crud.png)
 
 Les opérations CRUD utilisées sont :
 
