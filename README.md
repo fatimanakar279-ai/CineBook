@@ -93,19 +93,8 @@ Pour installer et exécuter le projet, il faut avoir :
 <a id="installation-et-lancement-du-projet"></a>
 ## 6. Installation et lancement du projet
 
-### Étape 1 : Cloner le projet
 
-```bash
-git clone https://github.com/fatimanakar279-ai/CineBook.git
-```
-
-### Étape 2 : Accéder au dossier
-
-```bash
-cd CineBook
-```
-
-### Étape 3 : Installer les dépendances
+### Étape 1 : Installer les dépendances
 
 ```bash
 npm install
