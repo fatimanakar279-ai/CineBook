@@ -172,9 +172,22 @@ Cette partie représente l'interface utilisateur de l'application.
 <a id="page-daccueil"></a>
 ### 8.1 Page d'accueil
 
-La page d'accueil affiche les différents films disponibles avec leurs informations, leurs images et leurs prix.
+**Présentation de l'interface :**
 
-L'utilisateur peut choisir un film et accéder à la réservation.
+La page d'accueil représente la première interface de l'application CineBook. Elle permet aux utilisateurs de découvrir les films disponibles et de consulter leurs informations.
+
+**Fonctionnalités :**
+- Affichage des films.
+- Présentation des titres et des prix.
+- Accès à la réservation à travers le bouton « Réserver ».
+
+**Capture d'écran :**
+
+![Page d'accueil](./public/images/accueil.png)
+
+**Explication du fonctionnement :**
+
+La page utilise des composants React pour afficher les films et faciliter la navigation vers le système de réservation.
 
 <a id="gestion-des-films"></a>
 ### 8.2 Gestion des films
