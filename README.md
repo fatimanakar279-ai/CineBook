@@ -88,10 +88,9 @@ Pour installer et exécuter le projet, il faut avoir :
 - npm
 - Visual Studio Code
 - Un navigateur web
-- Git (pour récupérer le projet)
 
 <a id="installation-et-lancement-du-projet"></a>
-## 6. Installation et lancement du projet
+
 
 
 ### Étape 1 : Installer les dépendances
@@ -100,7 +99,7 @@ Pour installer et exécuter le projet, il faut avoir :
 npm install
 ```
 
-### Étape 4 : Lancer l'application
+### Étape 2 : Lancer l'application
 
 ```bash
 npm run dev
