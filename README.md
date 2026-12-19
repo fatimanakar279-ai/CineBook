@@ -216,6 +216,19 @@ Les opérations CRUD utilisées sont :
 - **Read :** Afficher la liste des films.
 - **Update :** Modifier les informations d'un film.
 - **Delete :** Supprimer un film.
+- ### Explication du code
+
+#### 1. Initialisation et gestion de l'état
+
+![Code 1](./public/code1.png)
+
+#### 2. Ajout et modification d'un film
+
+![Code 2](./public/code2.png)
+
+#### 3. Suppression et affichage des films
+
+![Code 3](./public/code3.png)
 
 <a id="systeme-de-reservation"></a>
 ### 8.3 Système de réservation
