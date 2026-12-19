@@ -224,11 +224,11 @@ Les opérations CRUD utilisées sont :
 
 #### 2. Ajout et modification d'un film
 
-![Code 2](./public/code2.png)
+![Code 2](./public/code2.jpeg)
 
 #### 3. Suppression et affichage des films
 
-![Code 3](./public/code3.png)
+![Code 3](./public/code3.jpeg)
 
 <a id="systeme-de-reservation"></a>
 ### 8.3 Système de réservation
@@ -264,15 +264,19 @@ L'utilisateur peut sélectionner les places disponibles dans la salle de cinéma
 <a id="confirmation-de-reservation"></a>
 ### 8.5 Confirmation de réservation
 
-Après la sélection des places, l'utilisateur accède à une page de confirmation.
+### Confirmation de réservation
 
-Cette page affiche un résumé de la réservation :
+Après avoir sélectionné le film, la date, la séance et les places, l'utilisateur peut confirmer sa réservation.
+
+La page de confirmation affiche un récapitulatif des informations :
 
 - Le film choisi.
-- La date.
-- La séance.
-- Les places sélectionnées.
-- Le prix total.
+- La date de réservation.
+- La séance sélectionnée.
+- Les places réservées.
+- Le prix total à payer.
+
+![Confirmation de réservation](./public/images/confirmation.png)
 
 <a id="mes-reservations"></a>
 ### 8.6 Mes réservations
