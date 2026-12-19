@@ -281,7 +281,20 @@ La page de confirmation affiche un récapitulatif des informations :
 <a id="mes-reservations"></a>
 ### 8.6 Mes réservations
 
-Cette page permet à l'utilisateur de consulter ses réservations enregistrées et d'annuler une réservation.
+### Mes réservations
+
+Cette page permet à l'utilisateur de consulter la liste de ses réservations enregistrées.
+
+L'utilisateur peut voir :
+- Le titre du film.
+- La date de réservation.
+- La séance choisie.
+- Les places réservées.
+- Le prix total.
+
+Il peut également annuler une réservation.
+
+![Mes réservations](./public/images/mesReservation.png)
 
 <a id="page-introuvable"></a>
 ### 8.7 Page introuvable (404)
