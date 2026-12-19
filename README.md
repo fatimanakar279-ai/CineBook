@@ -24,6 +24,7 @@
 
 ---
 
+<a id="introduction"></a>
 ## 1. Introduction
 
 Dans le cadre de notre formation en développement digital, nous avons réalisé un projet web intitulé **CineBook**, une application de réservation de cinéma.
@@ -32,6 +33,7 @@ Ce projet a été développé avec React JS. Il permet aux utilisateurs de consu
 
 L'application propose également un espace d'administration pour gérer les films.
 
+<a id="presentation-du-projet"></a>
 ## 2. Présentation du projet
 
 CineBook est une application web qui facilite la réservation des places de cinéma.
@@ -43,6 +45,7 @@ Elle offre deux parties principales :
 
 L'application permet de suivre les réservations et de consulter leur récapitulatif.
 
+<a id="objectifs-du-projet"></a>
 ## 3. Objectifs du projet
 
 Les principaux objectifs de ce projet sont :
@@ -56,6 +59,7 @@ Les principaux objectifs de ce projet sont :
 - Utiliser LocalStorage pour conserver les réservations.
 - Réaliser les opérations CRUD pour la gestion des films.
 
+<a id="architecture-technique-du-projet"></a>
 ## 4. Architecture technique du projet
 
 Le projet utilise les technologies suivantes :
@@ -73,6 +77,7 @@ Le projet utilise les technologies suivantes :
 
 L'application est développée côté Front-end. Elle ne nécessite pas de serveur Backend ni de base de données.
 
+<a id="prerequis"></a>
 ## 5. Prérequis
 
 Pour installer et exécuter le projet, il faut avoir :
@@ -83,6 +88,7 @@ Pour installer et exécuter le projet, il faut avoir :
 - Un navigateur web
 - Git (pour la gestion du projet)
 
+<a id="installation-et-lancement-du-projet"></a>
 ## 6. Installation et lancement du projet
 
 ### Étape 1 : Cloner le projet
@@ -111,6 +117,7 @@ npm run dev
 
 Après le lancement, Vite affiche une adresse locale permettant d'accéder à l'application dans le navigateur.
 
+<a id="structure-des-fichiers"></a>
 ## 7. Structure des fichiers
 
 Le projet est organisé de la manière suivante :
@@ -155,16 +162,19 @@ CineBook/
 └── vite.config.js
 ```
 
+<a id="partie-front-end-react-js"></a>
 ## 8. Partie Front-end (React JS)
 
 Cette partie représente l'interface utilisateur de l'application.
 
+<a id="page-daccueil"></a>
 ### 8.1 Page d'accueil
 
 La page d'accueil affiche les différents films disponibles avec leurs informations, leurs images et leurs prix.
 
 L'utilisateur peut choisir un film et accéder à la réservation.
 
+<a id="gestion-des-films"></a>
 ### 8.2 Gestion des films
 
 L'application contient une interface d'administration permettant de gérer les films.
@@ -176,12 +186,14 @@ Les opérations CRUD utilisées sont :
 - **Update :** Modifier les informations d'un film.
 - **Delete :** Supprimer un film.
 
+<a id="systeme-de-reservation"></a>
 ### 8.3 Système de réservation
 
 L'utilisateur peut sélectionner un film, choisir une date et sélectionner une séance disponible.
 
 Les informations choisies sont gérées dans l'application avec Redux.
 
+<a id="selection-des-places"></a>
 ### 8.4 Sélection des places
 
 L'application affiche les places disponibles et celles qui sont déjà réservées.
@@ -190,6 +202,7 @@ L'utilisateur peut sélectionner plusieurs places disponibles.
 
 Les places déjà réservées ne peuvent pas être sélectionnées.
 
+<a id="confirmation-de-reservation"></a>
 ### 8.5 Confirmation de réservation
 
 Après la sélection des places, l'utilisateur accède à une page de confirmation.
@@ -202,14 +215,17 @@ Cette page affiche un résumé de la réservation :
 - Les places sélectionnées.
 - Le prix total.
 
+<a id="mes-reservations"></a>
 ### 8.6 Mes réservations
 
 Cette page permet à l'utilisateur de consulter ses réservations enregistrées et d'annuler une réservation.
 
+<a id="page-introuvable"></a>
 ### 8.7 Page introuvable (404)
 
 Cette page s'affiche lorsque l'utilisateur accède à une adresse qui n'existe pas dans l'application.
 
+<a id="gestion-detat-avec-redux"></a>
 ## 9. Gestion d'état avec Redux
 
 Redux est utilisé pour centraliser les données partagées entre les différents composants de l'application.
@@ -237,6 +253,7 @@ Il permet de mettre à jour les informations du film, de la date, de la séance 
 
 Le store contient l'état global de l'application et permet aux composants d'accéder aux données Redux.
 
+<a id="stockage-des-donnees-avec-localstorage"></a>
 ## 10. Stockage des données avec LocalStorage
 
 LocalStorage est utilisé pour conserver les réservations dans le navigateur.
@@ -245,6 +262,7 @@ Les données restent disponibles même après le rechargement de la page.
 
 Cela permet de retrouver les réservations précédentes sans utiliser une base de données externe.
 
+<a id="tests-et-resultats"></a>
 ## 11. Tests et résultats
 
 Plusieurs tests ont été réalisés pour vérifier le fonctionnement de l'application :
@@ -265,6 +283,7 @@ Plusieurs tests ont été réalisés pour vérifier le fonctionnement de l'appli
 
 Les tests effectués ont permis de vérifier le bon fonctionnement des principales fonctionnalités de CineBook.
 
+<a id="conclusion-generale"></a>
 ## 12. Conclusion générale
 
 La réalisation du projet CineBook nous a permis de mettre en pratique nos connaissances en développement Front-end avec React JS.
